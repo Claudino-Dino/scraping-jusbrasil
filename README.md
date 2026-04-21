@@ -4,6 +4,8 @@
 
 Esse é um projeto simples que eu fiz pra explorar web scraping na prática — mas que acabou ficando bem mais interessante do que eu esperava.
 
+O script lida com navegação paginada e limitações como bloqueios da CloudFlare por requisições repetidas.
+
 A ideia é direta: você digita um nome no terminal e o script vai até um site governamental de consulta de processos, percorre as páginas de resultado e te devolve um resumo com quantas vezes cada variação daquele nome aparece.
 
 Por exemplo, buscando por **“João”**, ele retorna algo como:
