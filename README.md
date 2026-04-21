@@ -13,7 +13,9 @@ Por exemplo, buscando por **“João”**, ele retorna algo como:
 
 ## 🎥 Demonstração 
 
-![Demo do projeto](/scraping-jus.gif)
+<p align="center">
+  <img src="/scraping-jus.gif" width="600">
+</p>
 
 ## ⚙️ O que acontece segundo a logica do script
 
