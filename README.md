@@ -13,15 +13,11 @@ Por exemplo, buscando por **“João”**, ele retorna algo como:
 * João Silva → X ocorrências
 * João Pereira → Y ocorrências
 
-## ⚙️ O que rola por trás
-
-Sem mágica, só trabalho bem feito:
+## ⚙️ O que acontece segundo a logica do script
 
 * navegação automática entre páginas (não fica preso na primeira)
 * coleta de dados direto do HTML
-* organização dos resultados em algo legível
-
-Foi um dos primeiros projetos onde eu realmente senti que estava “conversando” com um site de verdade, não só consumindo API.
+* organização dos resultados em algo legível (Caso queira transformar dados em .csv adicione esse comando ao codigo)
 
 ## ▶️ Como rodar
 
@@ -49,4 +45,4 @@ Também tratei esse projeto como uma **prova de conceito técnica**, evitando ex
 
 ---
 
-Se quiser evoluir, dá pra exportar os dados ou até transformar isso em uma API. Mas deixei assim de propósito: direto ao ponto.
+Se quiser evoluir, dá pra exportar os dados ou até transformar isso em uma API. Mas deixei assim de propósito.
